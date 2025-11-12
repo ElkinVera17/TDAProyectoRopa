@@ -1,0 +1,9 @@
+# Archivos y carpetas de Eclipse
+.classpath
+.project
+.settings/
+
+# Carpetas compiladas
+bin/
+target/
+
